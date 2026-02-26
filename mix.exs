@@ -1,7 +1,7 @@
 defmodule ExKeychain.MixProject do
   use Mix.Project
 
-  @version "0.1.0"
+  @version "0.1.1"
   @source_url "https://github.com/HeroesLament/ex_keychain"
 
   def project do
@@ -38,7 +38,7 @@ defmodule ExKeychain.MixProject do
 
   defp package do
     [
-      files: ~w(lib native/ex_keychain/.cargo native/ex_keychain/src native/ex_keychain/Cargo.toml mix.exs README.md LICENSE),
+      files: ~w(lib native/ex_keychain/.cargo native/ex_keychain/src native/ex_keychain/Cargo.toml native/ex_keychain/build.rs mix.exs README.md LICENSE),
       licenses: ["MIT"],
       links: %{"GitHub" => @source_url}
     ]
